@@ -2,7 +2,7 @@ repository:
   repository_name: ReleaseTest2
   release_tag: r3.2
   release_type: pre-release-alpha
-  release_date: null
+  release_date: '2026-12-15T19:18:24Z'
   src_commit_sha: cbfbfe93f6a558ac8b6eaebf5b7368b4ab8c46ec
   base_branch: main
 apis:
