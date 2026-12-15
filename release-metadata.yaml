@@ -2,7 +2,7 @@ repository:
   repository_name: ReleaseTest2
   release_tag: r2.3
   release_type: maintenance-release
-  release_date: null
+  release_date: '2026-12-15T21:01:41Z'
   src_commit_sha: a4d4893a49c321d356f26f2629f8ee3e37a4b57d
   base_branch: maintenance/r2
 apis:
