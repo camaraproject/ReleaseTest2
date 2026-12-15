@@ -26,30 +26,19 @@ Second test repository for end-to-end validation of the automated release workfl
 ## Release Information
 
 > [!NOTE]
-> Please be aware that the project will have frequent updates to the main branch. There are no compatibility guarantees associated with code in any branch, including main, until a new release is created. For example, changes may be reverted before a release is created. **For best results, use the latest available release**.
+> This is a pre-release. Pre-releases are for testing and may change before the public release.
 
-* The latest public release is [r2.2](https://github.com/camaraproject/ReleaseTest2/releases/tag/r2.2), with the following API versions:
-  * **sample-service 0.2.0**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.2/code/API_definitions/sample-service.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service.yaml)
-  * **sample-service-subscriptions 0.2.0**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.2/code/API_definitions/sample-service-subscriptions.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service-subscriptions.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service-subscriptions.yaml)
-  * **sample-implicit-events 0.2.0**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.2/code/API_definitions/sample-implicit-events.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-implicit-events.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-implicit-events.yaml)
+* This is release [r3.3](https://github.com/camaraproject/ReleaseTest2/releases/tag/r3.3) of ReleaseTest2, a pre-release, with the following API versions:
+  * **sample-service 0.3.0-alpha.3**
+  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r3.3/code/API_definitions/sample-service.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.3/code/API_definitions/sample-service.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.3/code/API_definitions/sample-service.yaml)
+  * **sample-service-subscriptions 0.3.0-alpha.3**
+  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r3.3/code/API_definitions/sample-service-subscriptions.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.3/code/API_definitions/sample-service-subscriptions.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.3/code/API_definitions/sample-service-subscriptions.yaml)
+  * **sample-implicit-events 0.3.0-alpha.3**
+  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r3.3/code/API_definitions/sample-implicit-events.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.3/code/API_definitions/sample-implicit-events.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.3/code/API_definitions/sample-implicit-events.yaml)
 
+* For changes in this release see [CHANGELOG-r3.md](https://github.com/camaraproject/ReleaseTest2/blob/r3.3/CHANGELOG/CHANGELOG-r3.md)
 * The latest public release is always available here: https://github.com/camaraproject/ReleaseTest2/releases/latest
-* Other releases of this repository are available in https://github.com/camaraproject/ReleaseTest2/releases
-* For changes see [CHANGELOG](https://github.com/camaraproject/ReleaseTest2/tree/main/CHANGELOG)
-
-### Upcoming Release Preview
-
-* Pre-release: [r3.2](https://github.com/camaraproject/ReleaseTest2/releases/tag/r3.2) (alpha)
-  * **sample-service 0.3.0-alpha.2**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r3.2/code/API_definitions/sample-service.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.2/code/API_definitions/sample-service.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.2/code/API_definitions/sample-service.yaml)
-  * **sample-service-subscriptions 0.3.0-alpha.2**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r3.2/code/API_definitions/sample-service-subscriptions.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.2/code/API_definitions/sample-service-subscriptions.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.2/code/API_definitions/sample-service-subscriptions.yaml)
-  * **sample-implicit-events 0.3.0-alpha.2**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r3.2/code/API_definitions/sample-implicit-events.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.2/code/API_definitions/sample-implicit-events.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r3.2/code/API_definitions/sample-implicit-events.yaml)
-
+* All releases of this repository are available in https://github.com/camaraproject/ReleaseTest2/releases; for changes in later releases see [CHANGELOG on main](https://github.com/camaraproject/ReleaseTest2/tree/main/CHANGELOG)
 <!-- CAMARA:RELEASE-INFO:END -->
 
 ## Canary target
