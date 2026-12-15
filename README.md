@@ -25,20 +25,17 @@ Second test repository for end-to-end validation of the automated release workfl
 
 ## Release Information
 
-> [!WARNING]
-> This is the maintenance branch of release cycle r2, not the main branch. It collects fixes for the next maintenance release of r2 and may contain changes that are not released yet. There are no compatibility guarantees for code in this branch until a release is created. **Use a release** (see below). Current development happens on the [main branch](https://github.com/camaraproject/ReleaseTest2/tree/main).
-
-* The latest release of release cycle r2 is [r2.2](https://github.com/camaraproject/ReleaseTest2/releases/tag/r2.2) (public release), with the following API versions:
-  * **sample-service 0.2.0**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.2/code/API_definitions/sample-service.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service.yaml)
+* This is release [r2.3](https://github.com/camaraproject/ReleaseTest2/releases/tag/r2.3) of ReleaseTest2, a maintenance release, with the following API versions:
+  * **sample-service 0.2.1**
+  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.3/code/API_definitions/sample-service.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.3/code/API_definitions/sample-service.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.3/code/API_definitions/sample-service.yaml)
   * **sample-service-subscriptions 0.2.0**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.2/code/API_definitions/sample-service-subscriptions.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service-subscriptions.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-service-subscriptions.yaml)
+  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.3/code/API_definitions/sample-service-subscriptions.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.3/code/API_definitions/sample-service-subscriptions.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.3/code/API_definitions/sample-service-subscriptions.yaml)
   * **sample-implicit-events 0.2.0**
-  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.2/code/API_definitions/sample-implicit-events.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-implicit-events.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.2/code/API_definitions/sample-implicit-events.yaml)
+  [[YAML]](https://github.com/camaraproject/ReleaseTest2/blob/r2.3/code/API_definitions/sample-implicit-events.yaml)  [[ReDoc]](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.3/code/API_definitions/sample-implicit-events.yaml&nocors)  [[Swagger]](https://camaraproject.github.io/swagger-ui/?url=https://raw.githubusercontent.com/camaraproject/ReleaseTest2/r2.3/code/API_definitions/sample-implicit-events.yaml)
 
-* For changes in release cycle r2 see [CHANGELOG-r2.md](https://github.com/camaraproject/ReleaseTest2/blob/maintenance/r2/CHANGELOG/CHANGELOG-r2.md)
-* The latest public release of this repository is always available here: https://github.com/camaraproject/ReleaseTest2/releases/latest
-* All releases of this repository are available in https://github.com/camaraproject/ReleaseTest2/releases
+* For changes in this release see [CHANGELOG-r2.md](https://github.com/camaraproject/ReleaseTest2/blob/r2.3/CHANGELOG/CHANGELOG-r2.md)
+* The latest public release is always available here: https://github.com/camaraproject/ReleaseTest2/releases/latest
+* All releases of this repository are available in https://github.com/camaraproject/ReleaseTest2/releases; for changes in later releases see [CHANGELOG on main](https://github.com/camaraproject/ReleaseTest2/tree/main/CHANGELOG)
 <!-- CAMARA:RELEASE-INFO:END -->
 
 ## Canary target
